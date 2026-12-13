@@ -15,7 +15,7 @@
         "IsTestingExclusive": false,
         "DownloadLinkTesting": "https://github.com/beer-psi/ExtraChat/releases/download/v1.5.0.6/latest.zip",
         "DownloadLinkUpdate": "https://github.com/beer-psi/ExtraChat/releases/download/v1.5.0.6/latest.zip",
-        "DownloadCount": 9,
+        "DownloadCount": 10,
         "LastUpdate": "1796318643341"
     },
     {
@@ -23,9 +23,9 @@
         "Name": "FF Logs Uploader",
         "Punchline": "An unofficial in-game log uploader client for FF Logs",
         "Description": "An alternative to the Archon App for uploading logs to the FF Logs service. Basic features are covered: uploading a log, splitting a log file, live logging.",
-        "Changelog": "- Give up on being smart with stopwatch",
+        "Changelog": "- Fix parser not working due to changes from FF Logs",
         "InternalName": "FFLogsUploaderPlugin",
-        "AssemblyVersion": "0.0.0.21",
+        "AssemblyVersion": "0.0.0.22",
         "RepoUrl": "https://github.com/beer-psi/FFLogsUploaderPlugin",
         "ApplicableVersion": "any",
         "Tags": [
@@ -38,12 +38,12 @@
             "Other"
         ],
         "DalamudApiLevel": 15,
-        "DownloadLinkInstall": "https://github.com/beer-psi/FFLogsUploaderPlugin/releases/download/v0.0.0.21/latest.zip",
+        "DownloadLinkInstall": "https://github.com/beer-psi/FFLogsUploaderPlugin/releases/download/v0.0.0.22/latest.zip",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadLinkTesting": "https://github.com/beer-psi/FFLogsUploaderPlugin/releases/download/v0.0.0.21/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/beer-psi/FFLogsUploaderPlugin/releases/download/v0.0.0.21/latest.zip",
-        "DownloadCount": 26,
-        "LastUpdate": "1792881428550"
+        "DownloadLinkTesting": "https://github.com/beer-psi/FFLogsUploaderPlugin/releases/download/v0.0.0.22/latest.zip",
+        "DownloadLinkUpdate": "https://github.com/beer-psi/FFLogsUploaderPlugin/releases/download/v0.0.0.22/latest.zip",
+        "DownloadCount": 0,
+        "LastUpdate": "1797142684215"
     }
 ]
